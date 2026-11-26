@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "expedition=yeti_hideout": {
+      "model": "bosses_expeditions:block/expedition_portal"
+    },
+    "expedition=sandworm_nest": {
+      "model": "bosses_expeditions:block/expedition_portal"
+    },
+    "expedition=dragon_tower": {
+      "model": "bosses_expeditions:block/expedition_portal"
+    },
+    "expedition=underworld_arena": {
+      "model": "bosses_expeditions:block/expedition_portal"
+    },
+    "expedition=kraken_ship": {
+      "model": "bosses_expeditions:block/expedition_portal"
+    }
+  }
+}

@@ -1,0 +1,31 @@
+modLoader = "javafml"
+loaderVersion = "[4,)"
+license = "MIT"
+
+[[mods]]
+modId = "bosses_expeditions"
+version = "1.0.0"
+displayName = "Bosses' Rise Expeditions"
+authors = "Community addon"
+description = '''Addon pour Bosses'Rise (Block Factory's Bosses). Supprime la génération naturelle des structures de boss et ajoute un monde hub où les joueurs se regroupent, puis lancent une expédition : la structure du boss est générée à la demande, dans une dimension dédiée, façon RPG.'''
+
+[[dependencies."bosses_expeditions"]]
+modId = "neoforge"
+type = "required"
+versionRange = "[21.1.209,)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies."bosses_expeditions"]]
+modId = "minecraft"
+type = "required"
+versionRange = "[1.21.1,1.22)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies."bosses_expeditions"]]
+modId = "block_factorys_bosses"
+type = "required"
+versionRange = "[2.1.2,)"
+ordering = "AFTER"
+side = "BOTH"

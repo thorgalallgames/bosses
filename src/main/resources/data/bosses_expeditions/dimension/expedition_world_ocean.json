@@ -1,0 +1,17 @@
+{
+  "type": "bosses_expeditions:expedition_world_ocean",
+  "generator": {
+    "type": "minecraft:flat",
+    "settings": {
+      "biome": "bosses_expeditions:expedition_world",
+      "features": false,
+      "lakes": false,
+      "layers": [
+        { "block": "minecraft:bedrock", "height": 1 },
+        { "block": "minecraft:stone", "height": 40 },
+        { "block": "minecraft:water", "height": 60 }
+      ],
+      "structure_overrides": []
+    }
+  }
+}

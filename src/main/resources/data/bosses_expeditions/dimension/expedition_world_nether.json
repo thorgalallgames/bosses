@@ -1,0 +1,16 @@
+{
+  "type": "bosses_expeditions:expedition_world_nether",
+  "generator": {
+    "type": "minecraft:flat",
+    "settings": {
+      "biome": "bosses_expeditions:expedition_world",
+      "features": false,
+      "lakes": false,
+      "layers": [
+        { "block": "minecraft:bedrock", "height": 1 },
+        { "block": "minecraft:netherrack", "height": 3 }
+      ],
+      "structure_overrides": []
+    }
+  }
+}

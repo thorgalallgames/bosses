@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "all": "bosses_expeditions:block/expedition_anchor"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "bosses_expeditions:block/return_anchor"
+    }
+  }
+}
